@@ -100,11 +100,6 @@ export const machines: Record<string, Machine> = {
     metric: (m, d) => (m === "solo" ? score(m, d) : undefined),
     pays: "A match win pays 1 at Casual, 2 at Club and 3 at Pro. Solo pays from 25 points. Online is free.",
   },
-  solstice: {
-    plays: 1, modes: ["run", "free", "ghost"], free: only("free"), top: 3,
-    tier: (m, d) => (m === "free" ? 0 : (Math.max(0, Math.min(3, Math.floor(n(d, "suns")))) as Tier)),
-    pays: "An event in The Run or a Ghost lap pays 1 for each sun it earns. Free Run is free play.",
-  },
   spillway: {
     plays: 2, modes: ["open", "daily", "slack", "ghost"], free: only("ghost"), top: 4,
     tier: byScore({ open: [3000, 15000, 50000], daily: [3000, 15000, 50000], slack: [2400, 12000, 40000] }), metric: score,

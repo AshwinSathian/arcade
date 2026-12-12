@@ -8,7 +8,6 @@ import nonetPoster from "../assets/posters/nonet.png";
 import noughtsPoster from "../assets/posters/noughts.png";
 import pinfallPoster from "../assets/posters/pinfall.png";
 import rallyPoster from "../assets/posters/rally.png";
-import solsticePoster from "../assets/posters/solstice.png";
 import spillwayPoster from "../assets/posters/spillway.png";
 import swishPoster from "../assets/posters/swish.png";
 import typesterPoster from "../assets/posters/typester.png";
@@ -30,8 +29,6 @@ import pinfallDesktop from "../assets/shots/pinfall-desktop.jpg";
 import pinfallPhone from "../assets/shots/pinfall-phone.jpg";
 import rallyDesktop from "../assets/shots/rally-desktop.png";
 import rallyPhone from "../assets/shots/rally-phone.png";
-import solsticeDesktop from "../assets/shots/solstice-desktop.jpg";
-import solsticePhone from "../assets/shots/solstice-phone.jpg";
 import spillwayDesktop from "../assets/shots/spillway-desktop.jpg";
 import spillwayPhone from "../assets/shots/spillway-phone.jpg";
 import swishDesktop from "../assets/shots/swish-desktop.jpg";
@@ -340,36 +337,6 @@ export const games: Game[] = [
     clipAlt: "Rally: an orange ball crossing a blue table between your red paddle and the opponent's.",
     desktop: { src: rallyDesktop, alt: "Rally on a desktop: the Match and Solo menu beside a blue table with a rally in progress." },
     phone: { src: rallyPhone, alt: "A Rally match on a phone, seen from behind your paddle." },
-  },
-  {
-    slug: "solstice",
-    name: "Solstice",
-    kind: "Street racing",
-    noun: "3D street racing game",
-    genre: ["Racing", "Arcade"],
-    line: "A 3D street racer: sixteen events across four made-up cities, from the longest day of the year to the longest night.",
-    about: [
-      "Solstice is a season of street racing in four cities: a coastal boulevard on 21 June, a desert casino strip in August, a neon harbour in the September rain and a mountain pass in snow on 21 December. Each leg has four events, among them Sundown, where the last car each lap goes dark, Eclipse, a one-on-one, and Blackout, where you have to wreck a set number of rivals. Suns earned in events open the later legs and five more cars. Your mechanic, Dot, texts you before and after every race.",
-      "The car accelerates on its own. Hold the brake through a bend to slide, and sliding, jumps, near misses and takedowns fill a three-cell Flare bar for bursts of speed. Free Run lets you set up any race you like, and Ghost laps can be sent as a link for someone else to race. Day and night follow your device's setting until you pick one.",
-    ],
-    modes: ["The Run", "Free Run", "Ghost"],
-    controls: "Touch buttons or tilt, the keyboard, or a gamepad",
-    kb: 58,
-    sizeNote: "One HTML file of about 58 KB compressed, plus a 27 KB font, with no image, model or audio files",
-    stack: "TypeScript, WebGL 2, Web Audio and Cloudflare Workers",
-    highlights: [
-      { title: "Cities built from the track", detail: "Each track is a spline, and the road, kerbs, barriers, buildings, terrain and lights are all generated from it when the city loads." },
-      { title: "Rivals drive your car's physics", detail: "They steer at a racing line worked out for each track and send the same inputs you do through the same simulation." },
-      { title: "Street lights cost nothing", detail: "The road shader knows the lamp spacing, so every pool of light along a lap is drawn for the price of one." },
-      { title: "A whole lap in a link", detail: "Ghost laps are stored as distance along the road and offset across it, compressed to about 4 KB of URL." },
-    ],
-    url: "https://solstice.ashwinsathian.com",
-    ground: "#0d0c14",
-    bright: "#ff6a3d",
-    poster: solsticePoster,
-    clipAlt: "Solstice at night in Kowa Bay: an orange car racing a pack under neon signs and lit towers on a wet expressway.",
-    desktop: { src: solsticeDesktop, alt: "Solstice on a desktop at night, a pack of cars on a neon-lit harbour expressway." },
-    phone: { src: solsticePhone, alt: "Solstice on a phone held upright in daylight, an orange car on a palm-lined boulevard with the touch buttons in the corner." },
   },
   {
     slug: "spillway",

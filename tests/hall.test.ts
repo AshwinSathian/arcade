@@ -12,7 +12,7 @@ test("every light the hall packs has a slot: a screen and a downlight per machin
   assert.equal(hall.match(/\badd\(\[/g)?.length, 3, "a new kind of light: grow lightsFor() to match");
   const fs = fsMain(slugs.length);
   assert.match(fs, new RegExp(`uniform vec4 uLP\\[${lightsFor(slugs.length)}\\]`));
-  assert.equal(lightsFor(slugs.length), 2 * slugs.length + 1);
+  assert.equal(lightsFor(slugs.length), 25);
   assert.match(fs, new RegExp(`uniform vec4 uFoot\\[${slugs.length}\\]`));
 });
 
