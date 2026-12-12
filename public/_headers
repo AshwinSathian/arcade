@@ -30,8 +30,6 @@
   Cache-Control: public, max-age=60, stale-while-revalidate=600
 /rally
   Cache-Control: public, max-age=60, stale-while-revalidate=600
-/solstice
-  Cache-Control: public, max-age=60, stale-while-revalidate=600
 /spillway
   Cache-Control: public, max-age=60, stale-while-revalidate=600
 /swish

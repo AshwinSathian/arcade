@@ -7,7 +7,7 @@ export const GET: APIRoute = () => {
   const body = [
     `# ${site.name}`,
     "",
-    `> Thirteen free games that run in a web browser on phone, tablet and desktop, made by ${site.author} (${site.authorUrl}). No install, no sign-up, no ads and no analytics. They stand in a 3D arcade drawn live in WebGL 2, whose source is open under the MIT licence: ${site.repo}`,
+    `> Twelve free games that run in a web browser on phone, tablet and desktop, made by ${site.author} (${site.authorUrl}). No install, no sign-up, no ads and no analytics. They stand in a 3D arcade drawn live in WebGL 2, whose source is open under the MIT licence: ${site.repo}`,
     "",
     `Every machine takes tokens, which cost nothing: a player starts with 12, good runs pay tokens back, and the cup refills while they are away. A player card with a random "Adjective Noun" tag holds them, kept in one browser cookie shared by every game. How it works: ${site.url}/tokens. What is kept: ${site.url}/privacy`,
     "",
