@@ -55,6 +55,12 @@ export const list = [
     "bright": "#ff8d3a"
   },
   {
+    "slug": "solstice",
+    "name": "Solstice",
+    "ground": "#0d0c14",
+    "bright": "#ff6a3d"
+  },
+  {
     "slug": "spillway",
     "name": "Spillway",
     "ground": "#10222c",

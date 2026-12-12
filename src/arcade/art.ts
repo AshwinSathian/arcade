@@ -109,6 +109,13 @@ export function motif(c: C, slug: string, x: number, y: number, s: number, fg: s
       c.setLineDash([]); c.beginPath(); c.arc(u * 4.3, -u * 1.5, u * 0.7, 0, Math.PI * 2); c.fill();
       break;
     }
+    case "solstice": { // a low sun on the horizon, and the road running into it
+      c.beginPath(); c.arc(0, -u * 0.4, u * 3.2, Math.PI, Math.PI * 2); c.closePath(); c.fill();
+      c.lineWidth = u * 0.35; c.beginPath(); c.moveTo(-u * 5, 0); c.lineTo(u * 5, 0); c.stroke();
+      c.beginPath(); c.moveTo(-u * 0.45, u * 0.5); c.lineTo(u * 0.45, u * 0.5); c.lineTo(u * 3.8, u * 4.8); c.lineTo(-u * 3.8, u * 4.8); c.closePath(); c.fill();
+      c.fillStyle = bg; c.fillRect(-u * 0.12, u * 1.1, u * 0.24, u * 0.6); c.fillRect(-u * 0.2, u * 2.3, u * 0.4, u * 0.9); c.fillRect(-u * 0.3, u * 3.7, u * 0.6, u * 1.1);
+      break;
+    }
     case "spillway": { // a door on a hydrofoil over three waves
       c.lineWidth = u * 0.55;
       for (let k = 0; k < 3; k++) { c.beginPath(); for (let i = 0; i <= 20; i++) { const px = -u * 5 + i * u / 2, py = u * (1.8 + k * 1.3) + Math.sin(i * 0.9 + k) * u * 0.35; i ? c.lineTo(px, py) : c.moveTo(px, py); } c.globalAlpha = 1 - k * 0.3; c.stroke(); }
