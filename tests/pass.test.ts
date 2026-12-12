@@ -15,8 +15,8 @@ const newCard = (now = T0) => parse(undefined, modes, now, rand).card;
 const enc = (o: unknown) => Buffer.from(JSON.stringify(o)).toString("base64url");
 const run = (mode: string, at: number) => ({ mode, at });
 
-test("twelve games, each with a machine", () => {
-  assert.equal(slugs.length, 12);
+test("thirteen games, each with a machine", () => {
+  assert.equal(slugs.length, 13);
   assert.deepEqual(Object.keys(machines).sort(), [...slugs].sort());
 });
 
@@ -197,7 +197,8 @@ test("tags: own names are cleaned to letters, digits, spaces, apostrophes and hy
 
 test("a full card still fits in a cookie", () => {
   const c: Card = newCard();
-  for (const s of slugs) { c.cr[s] = 9; c.paid[s] = [today(T0), 999]; c.dd[s] = today(T0); c.seen.push(s); for (const m of machines[s].modes) c.b[`${s}.${m}`] = 1e9; }
+  // end() keeps a best only for machines with a metric, so those are the slots a real card can fill.
+  for (const s of slugs) { c.cr[s] = 9; c.paid[s] = [today(T0), 999]; c.dd[s] = today(T0); c.seen.push(s); if (machines[s].metric) for (const m of machines[s].modes) c.b[`${s}.${m}`] = 1e9; }
   for (let k = 0; k < 12; k++) c.log.unshift([T0 / 1000, "lightkeeper", 99, "x".repeat(24)]);
   const s = serialise(c);
   assert.ok(s.length <= MAX, String(s.length));

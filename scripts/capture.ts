@@ -124,6 +124,13 @@ const games: Record<string, Shot> = {
       await wait(p, 12000);
     },
   },
+  solstice: {
+    // A Free Run at night in Kowa Bay, fast-forwarded past the start, the game's own bot driving.
+    url: 'https://solstice.ashwinsathian.com/?start=free&track=harbour&autoplay&nohint&theme=night&at=18', start: 3, dur: 9,
+    async play(p) {
+      await wait(p, 13000);
+    },
+  },
   spillway: {
     // The game's own bot at lantern night, switching to day and back so the loop closes on the same sky.
     url: 'https://spillway.ashwinsathian.com/?autoplay&start=open&at=120&theme=night', start: 2, dur: 9,
