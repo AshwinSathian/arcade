@@ -70,8 +70,8 @@ npm test             # astro check, build, then the site and Worker tests
 
 | Script | What it does |
 | --- | --- |
-| `npm run deploy` | Build and deploy the site to Cloudflare |
-| `npm run deploy:redirect` | Deploy the Worker that sends games.ashwinsathian.com on to the arcade |
+| `npm run deploy` | Test, build and deploy the site to Cloudflare, check that the live site is that build, and roll back if it isn't |
+| `npm run deploy:redirect` | Test and deploy the Worker that sends games.ashwinsathian.com on to the arcade, then follow the redirect once |
 | `npm run capture` | Re-record the gameplay clips from the live games (needs ffmpeg) |
 | `npm run hall` | Re-photograph the hall by day and by night (needs a real GPU), then build |
 | `npm run og` | Redraw the social cards, then build |

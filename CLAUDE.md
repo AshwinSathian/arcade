@@ -1,8 +1,10 @@
 # The Arcade
 
 - `npm test` builds the site, then runs every test; CI runs the same. One file without a build: `node --test tests/pass.test.ts`. Only `tests/site.test.mjs` reads `dist/`, so build before running it alone.
-- After changing `src/pass/`, also run `npm run pass && node scripts/pass-check.ts`. It drives the pass in a real browser and is in neither `npm test` nor CI.
-- Pushing to `main` runs CI and deploys nothing. `npm run deploy` publishes the site.
+- After changing `src/pass/`, also run `npm run pass && node scripts/pass-check.ts`. It drives the pass in a real browser; CI runs it, `npm test` doesn't.
+- CI runs on every pull request and on `main`; merge once it is green. It deploys nothing.
+- Push first, then deploy: a deploy ships `origin/main`, not your checkout.
+- Deploy with `npm run deploy`, never with `wrangler deploy` alone. It tests, builds, deploys, checks that the live site and `/pass.js` are that build, and puts the previous version back if they aren't. The games have the same `scripts/deploy.ts`: change it here, where its test is, and copy it over.
 - `npm run shoot` expects the built site at http://localhost:4332 and doesn't start it.
 
 ## The pass is a public API
